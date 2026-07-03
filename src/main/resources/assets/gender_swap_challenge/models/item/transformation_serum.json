@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "gender_swap_challenge:item/transformation_serum"
+	}
+}

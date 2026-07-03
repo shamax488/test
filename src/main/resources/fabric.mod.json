@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "gender_swap_challenge",
+	"version": "${version}",
+	"name": "Gender Swap Challenge Start",
+	"description": "Pick a starting gender... and get transformed into the opposite route! Complete real-life phase challenges on your new route.",
+	"authors": [
+		"Example"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.genderswap.GenderSwapMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"fabric-api": "*",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
